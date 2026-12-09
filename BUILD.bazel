@@ -10,5 +10,7 @@ py_binary(
         requirement("notebook"),
         requirement("matplotlib"),
         requirement("plotly"),
+        "//source/offboard/logging/bindings:log_reader_lib",
+        "//source/messages:perception_observers_py_proto"
     ],
 )
