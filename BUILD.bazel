@@ -10,7 +10,10 @@ py_binary(
         requirement("notebook"),
         requirement("matplotlib"),
         requirement("plotly"),
+        requirement("pandas"),
+        "//source/messages:perception_observers_py_proto",
         "//source/offboard/logging/bindings:log_reader_lib",
-        "//source/messages:perception_observers_py_proto"
+        "//source/core/logger/bindings:log_info_lib",
+        "//source/offboard/analysis/exe_test:elasticsearch_query_helpers",
     ],
 )
